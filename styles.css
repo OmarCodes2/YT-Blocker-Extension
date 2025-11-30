@@ -1,0 +1,55 @@
+/* YouTube Minimal - Styles */
+
+/* Hide sidebar on all pages */
+ytd-app #guide,
+#guide {
+  display: none !important;
+}
+
+/* On home feed - hide video grid and keep only search */
+ytd-rich-grid-renderer,
+ytd-two-column-browse-results-renderer {
+  display: none !important;
+}
+
+/* Hide recommendations on video pages */
+#secondary,
+ytd-watch-next-secondary-results-renderer,
+#related,
+ytd-watch-next-secondary-results-renderer {
+  display: none !important;
+}
+
+/* Ensure search bar is always visible */
+#search-form,
+ytd-searchbox {
+  display: block !important;
+}
+
+/* Hide mini player and other distractions */
+ytd-mini-guide-renderer,
+#mini-guide {
+  display: none !important;
+}
+
+/* On home feed, hide the main content grid */
+body[page-subtype="home"] ytd-rich-grid-renderer,
+body[page-subtype="home"] ytd-two-column-browse-results-renderer {
+  display: none !important;
+}
+
+/* Hide end screen recommendations */
+ytd-endscreen-renderer {
+  display: none !important;
+}
+
+/* Ensure video player container takes full width when recommendations are hidden */
+#primary {
+  max-width: 100% !important;
+}
+
+/* Hide shorts shelf if present */
+ytd-reel-shelf-renderer {
+  display: none !important;
+}
+
